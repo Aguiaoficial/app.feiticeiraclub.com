@@ -1,0 +1,405 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>APP FEITICEIRA.CLUB</title>
+
+<meta name="description" content="Acesse o APP FEITICEIRA.CLUB. Suporte 24/7 para ajudar você sempre que precisar.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://feiticeiraclub.com/">
+<link rel="icon" type="image/png" href="image.png">
+<meta name="theme-color" content="#100d18">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+    background: #100d18;
+}
+
+.app-frame {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    background: #fff;
+}
+
+/* MENU PRINCIPAL */
+
+.menu-wrap {
+    position: fixed;
+    z-index: 99999;
+    right: 14px;
+    bottom: max(14px, env(safe-area-inset-bottom));
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 9px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.menu-main {
+    width: 54px;
+    height: 54px;
+    border: 1px solid rgba(255,255,255,.3);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(145deg,#f5d991,#c9973e);
+    color: #211827;
+    font-size: 25px;
+    font-weight: 900;
+    cursor: pointer;
+    box-shadow: 0 5px 22px #0008;
+}
+
+.menu-items {
+    display: none;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.menu-items.open {
+    display: flex;
+}
+
+.menu-item {
+    border: 0;
+    border-radius: 999px;
+    min-height: 42px;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(135deg,#f5d991,#d7a94c);
+    color: #241a24;
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+    white-space: nowrap;
+    box-shadow: 0 5px 20px #0007;
+    cursor: pointer;
+}
+
+/* PAINEL DOS ANIMAIS */
+
+.animal-panel {
+    display: none;
+    width: min(330px,calc(100vw - 28px));
+    max-height: min(65vh,560px);
+    overflow-y: auto;
+    padding: 13px;
+    border: 1px solid #d7b45e;
+    border-radius: 15px;
+    background: rgba(23,18,30,.98);
+    color: #fff;
+    box-shadow: 0 8px 28px #0009;
+}
+
+.animal-panel.open {
+    display: block;
+}
+
+.panel-title {
+    margin: 0 0 5px;
+    color: #f5d991;
+    font-size: 14px;
+    font-weight: 900;
+}
+
+.panel-note {
+    margin: 0 0 10px;
+    color: #c9c0ce;
+    font-size: 10px;
+    line-height: 1.45;
+}
+
+.animal-item {
+    padding: 9px 2px;
+    border-top: 1px solid #ffffff20;
+}
+
+.animal-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    color: #f5d991;
+    font-size: 12px;
+}
+
+.animal-heading span {
+    font-size: 9px;
+    letter-spacing: .1em;
+    color: #b8adbf;
+}
+
+.animal-pulls {
+    margin-top: 4px;
+    color: #f8f4ec;
+    font-size: 12px;
+    line-height: 1.45;
+}
+
+.source-note {
+    display: block;
+    margin-top: 10px;
+    color: #aaa0b1;
+    font-size: 9px;
+    line-height: 1.4;
+}
+
+.source-note a {
+    color: #f5d991;
+}
+
+@media(max-width:480px) {
+    .menu-wrap {
+        right: 10px;
+        bottom: max(10px,env(safe-area-inset-bottom));
+    }
+
+    .menu-main {
+        width: 50px;
+        height: 50px;
+    }
+
+    .menu-item {
+        min-height: 40px;
+        font-size: 11px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- APLICATIVO -->
+<iframe
+    class="app-frame"
+    src="https://app.feiticeira.club/pr/2iCVbLKr"
+    title="Aplicativo Feiticeira.club"
+    allow="clipboard-read; clipboard-write; fullscreen"
+    allowfullscreen
+    referrerpolicy="strict-origin-when-cross-origin">
+</iframe>
+
+<!-- MENU FLUTUANTE -->
+<div class="menu-wrap">
+
+    <div class="menu-items" id="menuItems" aria-hidden="true">
+
+        <!-- PAINEL DAS PUXADAS -->
+        <section class="animal-panel" id="animalPanel" aria-hidden="true">
+
+            <h2 class="panel-title">🐾 Puxadas dos 25 animais</h2>
+
+            <p class="panel-note">
+                Tabela ilustrativa de associações tradicionais.
+                As relações podem variar conforme a fonte.
+            </p>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>01 · Avestruz</b><span>PUXA</span></div>
+                <div class="animal-pulls">Vaca, Águia, Galo, Pavão e Peru</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>02 · Águia</b><span>PUXA</span></div>
+                <div class="animal-pulls">Coelho, Avestruz, Galo, Pavão e Peru</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>03 · Burro</b><span>PUXA</span></div>
+                <div class="animal-pulls">Cavalo, Elefante, Touro, Veado, Coelho e Cobra</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>04 · Borboleta</b><span>PUXA</span></div>
+                <div class="animal-pulls">Cabra, Elefante, Gato, Leão, Cachorro e Galo</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>05 · Cachorro</b><span>PUXA</span></div>
+                <div class="animal-pulls">Galo, Gato, Camelo, Macaco, Porco e Pavão</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>06 · Cabra</b><span>PUXA</span></div>
+                <div class="animal-pulls">Carneiro, Macaco, Elefante, Touro, Tigre e Urso</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>07 · Carneiro</b><span>PUXA</span></div>
+                <div class="animal-pulls">Cabra, Touro, Veado e Vaca</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>08 · Camelo</b><span>PUXA</span></div>
+                <div class="animal-pulls">Cachorro, Urso, Elefante e Cabra</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>09 · Cobra</b><span>PUXA</span></div>
+                <div class="animal-pulls">Burro, Porco, Jacaré e Coelho</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>10 · Coelho</b><span>PUXA</span></div>
+                <div class="animal-pulls">Águia, Burro, Gato e Cobra</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>11 · Cavalo</b><span>PUXA</span></div>
+                <div class="animal-pulls">Burro, Touro, Veado e Elefante</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>12 · Elefante</b><span>PUXA</span></div>
+                <div class="animal-pulls">Burro, Borboleta, Leão, Urso e Camelo</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>13 · Galo</b><span>PUXA</span></div>
+                <div class="animal-pulls">Avestruz, Águia, Cachorro, Pavão e Peru</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>14 · Gato</b><span>PUXA</span></div>
+                <div class="animal-pulls">Cachorro, Borboleta, Leão e Tigre</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>15 · Jacaré</b><span>PUXA</span></div>
+                <div class="animal-pulls">Macaco, Porco e Cobra</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>16 · Leão</b><span>PUXA</span></div>
+                <div class="animal-pulls">Elefante, Gato, Tigre e Urso</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>17 · Macaco</b><span>PUXA</span></div>
+                <div class="animal-pulls">Cachorro, Cabra, Peru e Jacaré</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>18 · Porco</b><span>PUXA</span></div>
+                <div class="animal-pulls">Cobra, Peru, Jacaré e Cachorro</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>19 · Pavão</b><span>PUXA</span></div>
+                <div class="animal-pulls">Avestruz, Águia, Galo e Peru</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>20 · Peru</b><span>PUXA</span></div>
+                <div class="animal-pulls">Avestruz, Águia, Galo, Pavão e Veado</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>21 · Touro</b><span>PUXA</span></div>
+                <div class="animal-pulls">Vaca, Burro e Cabra</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>22 · Tigre</b><span>PUXA</span></div>
+                <div class="animal-pulls">Gato, Leão e Cabra</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>23 · Urso</b><span>PUXA</span></div>
+                <div class="animal-pulls">Leão, Elefante, Camelo e Cabra</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>24 · Veado</b><span>PUXA</span></div>
+                <div class="animal-pulls">Peru, Burro e Cabra</div>
+            </div>
+
+            <div class="animal-item">
+                <div class="animal-heading"><b>25 · Vaca</b><span>PUXA</span></div>
+                <div class="animal-pulls">Touro, Avestruz e Carneiro</div>
+            </div>
+
+            <small class="source-note">
+                As puxadas são associações populares e não representam
+                previsões ou garantia de resultados.
+            </small>
+
+        </section>
+
+        <button class="menu-item" id="animalButton" type="button">
+            🐾 PUXADAS DOS ANIMAIS
+        </button>
+
+        <a class="menu-item"
+           href="https://acertosonline.com.br/"
+           target="_blank"
+           rel="noopener noreferrer">
+           ↗ ACERTOS ONLINE
+        </a>
+
+        <a class="menu-item"
+           href="https://superacertos.net.br/"
+           target="_blank"
+           rel="noopener noreferrer">
+           ↗ SUPER ACERTOS
+        </a>
+
+    </div>
+
+    <button class="menu-main" id="menuToggle"
+            type="button" aria-label="Abrir menu"
+            aria-expanded="false">
+        ☰
+    </button>
+
+</div>
+
+<script>
+const menuToggle = document.getElementById('menuToggle');
+const menuItems = document.getElementById('menuItems');
+const animalButton = document.getElementById('animalButton');
+const animalPanel = document.getElementById('animalPanel');
+
+menuToggle.addEventListener('click', () => {
+
+    const open = menuItems.classList.toggle('open');
+
+    menuToggle.textContent = open ? '×' : '☰';
+
+    menuToggle.setAttribute('aria-expanded', String(open));
+    menuItems.setAttribute('aria-hidden', String(!open));
+
+    if (!open) {
+        animalPanel.classList.remove('open');
+        animalPanel.setAttribute('aria-hidden', 'true');
+    }
+});
+
+animalButton.addEventListener('click', () => {
+
+    const open = animalPanel.classList.toggle('open');
+
+    animalPanel.setAttribute('aria-hidden', String(!open));
+    animalButton.setAttribute('aria-expanded', String(open));
+
+});
+</script>
+
+</body>
+</html>
